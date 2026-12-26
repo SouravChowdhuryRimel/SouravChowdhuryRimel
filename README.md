@@ -1,6 +1,6 @@
 # Hi 👋, I'm Sourav Chowdhury
 
-### A passionate backend developer from Bangladesh
+### Full Stack developer from Bangladesh
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=SouravChowdhuryRimel&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
